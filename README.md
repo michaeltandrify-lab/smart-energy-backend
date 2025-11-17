@@ -12,7 +12,7 @@ Backend du projet **Smart Energy** : collecte et stocke les données de consomma
 
 ## 🗂 Structure
 
-
+```
 
 backend/
 │
@@ -23,7 +23,7 @@ backend/
 ├── .gitignore        # Fichiers ignorés par Git
 ├── package.json      # Dépendances et scripts Node.js
 └── server.js         # Point d'entrée
-
+```
 
 ## ⚡ Fonctionnalités
 
